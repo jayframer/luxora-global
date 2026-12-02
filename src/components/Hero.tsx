@@ -72,7 +72,7 @@ export const Hero: React.FC<{ onExploreProducts: () => void; className?: string 
               transition={{ duration: 0.5, delay: 0.08, ease: 'easeOut' }}
               className="text-[15px] leading-[1.8] mb-10 max-w-[440px] text-light-text dark:text-dark-text"
             >
-              Practical wholesale products across biodegradable packaging, kitchenware, and automotive — with simple inquiry-based sourcing.
+              Practical wholesale products across biodegradable packaging, kitchenware, automotive, and door handles — with simple inquiry-based sourcing.
             </motion.p>
 
             <motion.div

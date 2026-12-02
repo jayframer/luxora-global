@@ -186,5 +186,12 @@ export const categories: Category[] = [
         catalogUrl: "/catalog/LuxoraGlobal_Biodegradable.pdf"
       }
     ]
+  },
+  {
+    id: "door-handles",
+    name: "Door Handles",
+    description: "Durable and stylish door handles for homes, offices, and commercial spaces.",
+    image: photo('cat-doorhandles', 960, 644),
+    products: []
   }
 ];

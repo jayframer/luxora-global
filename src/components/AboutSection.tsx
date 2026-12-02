@@ -73,7 +73,7 @@ export const AboutSection: React.FC<{ className?: string }> = ({ className }) =>
           className="space-y-6 text-[15px] leading-[1.8] opacity-80 md:pt-16"
         >
           <p>
-            Luxora Global connects retailers with practical wholesale products across biodegradable products, kitchenware, and automotive categories.
+            Luxora Global connects retailers with practical wholesale products across biodegradable products, kitchenware, automotive, and door handle categories.
           </p>
           <p>
             Our goal is simple: make product discovery and wholesale communication easier for retailers. Instead of complicated purchasing systems, we focus on understanding retailer requirements, connecting them with suitable products, and helping move the conversation from inquiry to supply.

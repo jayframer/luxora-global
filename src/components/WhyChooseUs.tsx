@@ -21,7 +21,7 @@ const features = [
   {
     icon: <Grid className="w-6 h-6 mb-4 opacity-80" />,
     title: "Multiple Categories",
-    description: "Source products across biodegradable goods, kitchenware, and automotive categories."
+    description: "Source products across biodegradable goods, kitchenware, automotive, and door handle categories."
   }
 ];
 
