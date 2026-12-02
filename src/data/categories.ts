@@ -192,6 +192,60 @@ export const categories: Category[] = [
     name: "Door Handles",
     description: "Durable and stylish door handles for homes, offices, and commercial spaces.",
     image: photo('cat-doorhandles', 960, 644),
-    products: []
+    products: [
+      {
+        id: "dh-1",
+        name: "PE 4002",
+        description: "Contemporary square-profile door handle with a clean linear design, offered in a range of finishes for homes, offices, and commercial spaces.",
+        image: photo('pe-4002', 960, 618),
+        categoryId: "door-handles"
+      },
+      {
+        id: "dh-2",
+        name: "PE 4003",
+        description: "Sculpted wave-profile door handle with a decorative centre detail, available in a range of finishes for homes, offices, and commercial spaces.",
+        image: photo('pe-4003', 960, 616),
+        categoryId: "door-handles"
+      },
+      {
+        id: "dh-3",
+        name: "PE 4004",
+        description: "Slim tapered lever handle with a faceted, angular profile, offered in a range of finishes for homes, offices, and commercial spaces.",
+        image: photo('pe-4004', 960, 621),
+        categoryId: "door-handles"
+      },
+      {
+        id: "dh-4",
+        name: "PE 4012",
+        description: "Straight bar-style lever handle with crisp faceted ends, offered in a range of finishes for homes, offices, and commercial spaces.",
+        image: photo('pe-4012', 960, 604),
+        categoryId: "door-handles"
+      },
+      {
+        id: "dh-5",
+        name: "PE 4014",
+        description: "Minimal slim-bar lever handle with contrasting end caps, offered in a range of finishes for homes, offices, and commercial spaces.",
+        image: photo('pe-4014', 960, 630),
+        categoryId: "door-handles"
+      },
+      {
+        id: "dh-catalog",
+        name: "Explore Our Full Range",
+        description: "Browse our complete door handle and hardware catalog. Download it to find exactly what you need.",
+        image: photo('cat-doorhandles', 960, 644),
+        categoryId: "door-handles",
+        type: "catalog",
+        catalogUrl: "/catalog/LuxoraGlobal_Hardware.pdf"
+      },
+      {
+        id: "dh-catalog-pe435",
+        name: "PE 435-589",
+        description: "Explore our PE 435-589 door handle range. Browse or download the complete catalog to find exactly what you need.",
+        image: photo('cat-doorhandles', 960, 644),
+        categoryId: "door-handles",
+        type: "catalog",
+        catalogUrl: "/catalog/LuxoraGlobal_PE435-589.pdf"
+      }
+    ]
   }
 ];
